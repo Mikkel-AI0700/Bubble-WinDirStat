@@ -1,0 +1,6 @@
+*
+!Dockerfile
+!requirements.txt
+!VIBOS_APP.py
+!tests
+!tests/**
